@@ -11,6 +11,7 @@
 | [vk-games-publish](skills/vk-games-publish/SKILL.md) | ВК Игры и Одноклассники |
 | [pikabu-publish](skills/pikabu-publish/SKILL.md) | Пикабу Игры |
 | [crazygames-publish](skills/crazygames-publish/SKILL.md) | CrazyGames |
+| [playgama-publish](skills/playgama-publish/SKILL.md) | Playgama |
 
 ## Установка
 
