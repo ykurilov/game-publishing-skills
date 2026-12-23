@@ -9,6 +9,7 @@
 | Скилл | Площадка |
 |---|---|
 | [vk-games-publish](skills/vk-games-publish/SKILL.md) | ВК Игры и Одноклассники |
+| [pikabu-publish](skills/pikabu-publish/SKILL.md) | Пикабу Игры |
 
 ## Установка
 
