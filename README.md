@@ -10,6 +10,7 @@
 |---|---|
 | [vk-games-publish](skills/vk-games-publish/SKILL.md) | ВК Игры и Одноклассники |
 | [pikabu-publish](skills/pikabu-publish/SKILL.md) | Пикабу Игры |
+| [crazygames-publish](skills/crazygames-publish/SKILL.md) | CrazyGames |
 
 ## Установка
 
